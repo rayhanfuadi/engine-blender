@@ -1,0 +1,9 @@
+{
+  "use": "puppet show, wooden stage in the clouds, red curtains, puppeteer, puppet handle, strings, the sky above the clouds",
+  "look": "night",
+  "surface": "wood",
+  "ambience": null,
+  "stage": [-16, -6, 16, 6],
+  "lanes": [],
+  "spots": [[0, 9, 0], [-9, 9, 0], [9, 9, 0]]
+}
